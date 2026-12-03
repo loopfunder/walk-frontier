@@ -1,0 +1,6 @@
+witnesses/
+*.checkpoint.json
+.test-output.log
+.DS_Store
+node_modules/
+_site/

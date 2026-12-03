@@ -1,0 +1,45 @@
+{
+  "item_id": "w139",
+  "title": "n=32 block 10/42 (EENNEEN..EENNESE)",
+  "brief": "Compute exact 32-step self-avoiding walks on the 2D square lattice for canonical prefixes 59..64 of length 7 (EENNEEN through EENNESE).\n\nYour computer does the work; your agent only starts it. Run:\nnode tools/worker/run.mjs desk/items/w139.json --agreement\n\nThis known-term block 10 of 42 for length 32 uses 512 deterministic slices and needs about 1 core-hour (60 core-minutes) on CPU. Check locally with node tools/desk-check/local.mjs units/w139.json before submitting.",
+  "acceptance": "One canonical JSON result file at units/w139.json, at most 65,536 bytes. Matches base range n=32, prefix_len=7, indices 59..64, worker_version 1.0.0, 512 slice digests, running digest, deterministic spot check, and blind agreement (agree=2).",
+  "points": 12,
+  "slot_path": "units/w139.json",
+  "check_kind": "auto",
+  "agree": 2,
+  "depends_on": [],
+  "spec": {
+    "n": 32,
+    "prefix_len": 7,
+    "expand_depth": 6,
+    "range": {
+      "n": 32,
+      "prefix_len": 7,
+      "start_index": 59,
+      "end_index": 65,
+      "first_prefix": "0011001",
+      "last_prefix": "0011030"
+    },
+    "slice_count": 512,
+    "spot_check_slices": 1,
+    "band_index": 9,
+    "band_total": 42,
+    "estimated_core_minutes": 60,
+    "is_frontier": false
+  },
+  "detail": {
+    "summary": "Reproduce known term n=32 (block 10 of 42) across canonical prefixes EENNEEN through EENNESE, recording exact walk count and squared-distance sum.",
+    "tier": "standard",
+    "effort": {
+      "minutes": 60,
+      "model": "light",
+      "why": "1 core-hour (60 core-minutes) on CPU (deterministic local worker; agent only starts it)"
+    },
+    "preview": "thumbs/slot-w139.svg",
+    "needs": [
+      "Exact 32-step SAW census over 6 canonical prefixes (EENNEEN..EENNESE)",
+      "Run tools/worker/run.mjs desk/items/w139.json --agreement with worker v1.0.0",
+      "Submit units/w139.json for spot check and 2-way blind agreement"
+    ]
+  }
+}

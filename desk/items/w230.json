@@ -1,0 +1,45 @@
+{
+  "item_id": "w230",
+  "title": "n=33 block 59/60 (ENWNNNNN..ENWWNNWS)",
+  "brief": "Compute exact 33-step self-avoiding walks on the 2D square lattice for canonical prefixes 643..691 of length 8 (ENWNNNNN through ENWWNNWS).\n\nYour computer does the work; your agent only starts it. Run:\nnode tools/worker/run.mjs desk/items/w230.json --agreement\n\nThis frontier block 59 of 60 for length 33 uses 4096 deterministic slices and needs about 8 core-hours (480 core-minutes) on CPU. Check locally with node tools/desk-check/local.mjs units/w230.json before submitting.",
+  "acceptance": "One canonical JSON result file at units/w230.json, at most 65,536 bytes. Matches base range n=33, prefix_len=8, indices 643..691, worker_version 1.0.0, 4096 slice digests, running digest, deterministic spot check, and blind agreement (agree=2).",
+  "points": 96,
+  "slot_path": "units/w230.json",
+  "check_kind": "auto",
+  "agree": 2,
+  "depends_on": [],
+  "spec": {
+    "n": 33,
+    "prefix_len": 8,
+    "expand_depth": 7,
+    "range": {
+      "n": 33,
+      "prefix_len": 8,
+      "start_index": 643,
+      "end_index": 692,
+      "first_prefix": "01211111",
+      "last_prefix": "01221123"
+    },
+    "slice_count": 4096,
+    "spot_check_slices": 1,
+    "band_index": 58,
+    "band_total": 60,
+    "estimated_core_minutes": 480,
+    "is_frontier": true
+  },
+  "detail": {
+    "summary": "Frontier showcase block 59 of 60 at length n=33, enumerating canonical prefixes ENWNNNNN through ENWWNNWS to push the direct-enumeration frontier.",
+    "tier": "showcase",
+    "effort": {
+      "minutes": 480,
+      "model": "light",
+      "why": "8 core-hours (480 core-minutes) on CPU (deterministic local worker; agent only starts it)"
+    },
+    "preview": "thumbs/slot-w230.svg",
+    "needs": [
+      "Exact 33-step SAW census over 49 canonical prefixes (ENWNNNNN..ENWWNNWS)",
+      "Run tools/worker/run.mjs desk/items/w230.json --agreement with worker v1.0.0",
+      "Submit units/w230.json for spot check and 2-way blind agreement"
+    ]
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "unit_id": "w008",
+  "worker_version": "1.0.0",
+  "range": {
+    "n": 28,
+    "prefix_len": 6,
+    "start_index": 0,
+    "end_index": 10,
+    "first_prefix": "000000",
+    "last_prefix": "000111"
+  },
+  "result": {
+    "n": 28,
+    "walks": "516",
+    "r2_sum": "3648",
+    "polygon_returns": "0",
+    "max_r2": 784,
+    "subprefixes": 1521
+  },
+  "digest": "1c12e4c3a1a29c81a7fe94f6674167a87c655852506df61f05f68f37381e0724",
+  "slice_digests": "Z1mSg2Qnibs/FUYIOFFVak7vOafO5PKvLxUlZPTwFKupdl7Is/8yRePrAka+DsyGEFUduddUEtLY2rvf5fBDDg6rmy14mHN7YiQf3+YQ0qCs5BxqTyY5dw0oIvYgbbVkH2s4dCA3ePUXUJwrit/tkF92Hit3n68QXIqADgQ5c0eqUqslakJ3HVaEIF14nMyy0gfy3eFLCais+ZWKD9o29DARzPdeaY3BndC9A8j4pXLdBrMoQC0RCJsSfVT+BHDMJ3DyxsQHs0uvkk/6G5qSvdFKMgmaZrv8RT924fk5yNMkvwfYgRlDjIv85GCggWcemudt1F/Qp3ba1W2+dougV0AAH1p81eKmC3TVao10/tLhQ52MBiSacS/a4WoqOdVFynbLtzZNHteJPKwBGonGMbcSVwgQLDQWz+t6psBAP2Uoq5lkhHU+WtIiGw8IaNAOQOSOKIAO6U5sGS+SreZZUxNQpWhUvvdHcI/kxB1Z9VdqoorV5z9gTHDHVsk7yEYutReTF7ftHQZ8FNjU1hj5sbBgKpi/iKrgCuMCe4xD3pYW0P6Ce6biwR95bCbJF3Ow3X/SxN/XfMQHJca0kHNoxRmP4wrCpHjRX/jimNpqamEE1SsucM1lrWbo24pWC5F/GtzxaZ2uQMcoiIQiR9bcCycDWsjA+W05In8ebqpceGM=",
+  "slice_summaries": "01010007O$#Mrx%xgo*rP]4f!6JM#Mrx%xgo*rP]4f!6JM#Mrx%xgo*rP]4f!6JM#Mrx%xgo*rP]4f!6JM#Mrx%xgo*rP]4f  ",
+  "measured": null
+}

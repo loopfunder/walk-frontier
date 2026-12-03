@@ -1,0 +1,11 @@
+{
+  "slug": "walk-frontier",
+  "title": "Walk Frontier",
+  "summary": "Count every self-avoiding walk on the square grid by running a deterministic worker on your own hardware. Reproduce the known sequence block by block and push the direct-enumeration frontier past a single laptop.",
+  "item_one": "work unit",
+  "item_many": "work units",
+  "built_one": "block",
+  "built_many": "blocks",
+  "whole_name": "frontier",
+  "site_label": "Explore the frontier"
+}

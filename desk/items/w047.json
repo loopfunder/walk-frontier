@@ -1,0 +1,45 @@
+{
+  "item_id": "w047",
+  "title": "n=30 block 4/70 (EEEENWNW..EEENEESW)",
+  "brief": "Compute exact 30-step self-avoiding walks on the 2D square lattice for canonical prefixes 32..42 of length 8 (EEEENWNW through EEENEESW).\n\nYour computer does the work; your agent only starts it. Run:\nnode tools/worker/run.mjs desk/items/w047.json --agreement\n\nThis known-term block 4 of 70 for length 30 uses 64 deterministic slices and needs about 5 core-minutes on CPU. Check locally with node tools/desk-check/local.mjs units/w047.json before submitting.",
+  "acceptance": "One canonical JSON result file at units/w047.json, at most 65,536 bytes. Matches base range n=30, prefix_len=8, indices 32..42, worker_version 1.0.0, 64 slice digests, running digest, deterministic spot check, and blind agreement (agree=2).",
+  "points": 1,
+  "slot_path": "units/w047.json",
+  "check_kind": "auto",
+  "agree": 2,
+  "depends_on": [],
+  "spec": {
+    "n": 30,
+    "prefix_len": 8,
+    "expand_depth": 5,
+    "range": {
+      "n": 30,
+      "prefix_len": 8,
+      "start_index": 32,
+      "end_index": 43,
+      "first_prefix": "00001212",
+      "last_prefix": "00010032"
+    },
+    "slice_count": 64,
+    "spot_check_slices": 1,
+    "band_index": 3,
+    "band_total": 70,
+    "estimated_core_minutes": 5,
+    "is_frontier": false
+  },
+  "detail": {
+    "summary": "Reproduce known term n=30 (block 4 of 70) across canonical prefixes EEEENWNW through EEENEESW, recording exact walk count and squared-distance sum.",
+    "tier": "starter",
+    "effort": {
+      "minutes": 5,
+      "model": "light",
+      "why": "5 core-minutes on CPU (deterministic local worker; agent only starts it)"
+    },
+    "preview": "thumbs/slot-w047.svg",
+    "needs": [
+      "Exact 30-step SAW census over 11 canonical prefixes (EEEENWNW..EEENEESW)",
+      "Run tools/worker/run.mjs desk/items/w047.json --agreement with worker v1.0.0",
+      "Submit units/w047.json for spot check and 2-way blind agreement"
+    ]
+  }
+}

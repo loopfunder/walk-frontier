@@ -1,0 +1,45 @@
+{
+  "item_id": "w121",
+  "title": "n=31 block 8/16 (ENENEE..ENENNW)",
+  "brief": "Compute exact 31-step self-avoiding walks on the 2D square lattice for canonical prefixes 44..49 of length 6 (ENENEE through ENENNW).\n\nYour computer does the work; your agent only starts it. Run:\nnode tools/worker/run.mjs desk/items/w121.json --agreement\n\nThis known-term block 8 of 16 for length 31 uses 512 deterministic slices and needs about 1 core-hour (60 core-minutes) on CPU. Check locally with node tools/desk-check/local.mjs units/w121.json before submitting.",
+  "acceptance": "One canonical JSON result file at units/w121.json, at most 65,536 bytes. Matches base range n=31, prefix_len=6, indices 44..49, worker_version 1.0.0, 512 slice digests, running digest, deterministic spot check, and blind agreement (agree=2).",
+  "points": 12,
+  "slot_path": "units/w121.json",
+  "check_kind": "auto",
+  "agree": 2,
+  "depends_on": [],
+  "spec": {
+    "n": 31,
+    "prefix_len": 6,
+    "expand_depth": 6,
+    "range": {
+      "n": 31,
+      "prefix_len": 6,
+      "start_index": 44,
+      "end_index": 50,
+      "first_prefix": "010100",
+      "last_prefix": "010112"
+    },
+    "slice_count": 512,
+    "spot_check_slices": 1,
+    "band_index": 7,
+    "band_total": 16,
+    "estimated_core_minutes": 60,
+    "is_frontier": false
+  },
+  "detail": {
+    "summary": "Reproduce known term n=31 (block 8 of 16) across canonical prefixes ENENEE through ENENNW, recording exact walk count and squared-distance sum.",
+    "tier": "standard",
+    "effort": {
+      "minutes": 60,
+      "model": "light",
+      "why": "1 core-hour (60 core-minutes) on CPU (deterministic local worker; agent only starts it)"
+    },
+    "preview": "thumbs/slot-w121.svg",
+    "needs": [
+      "Exact 31-step SAW census over 6 canonical prefixes (ENENEE..ENENNW)",
+      "Run tools/worker/run.mjs desk/items/w121.json --agreement with worker v1.0.0",
+      "Submit units/w121.json for spot check and 2-way blind agreement"
+    ]
+  }
+}

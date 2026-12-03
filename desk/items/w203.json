@@ -1,0 +1,45 @@
+{
+  "item_id": "w203",
+  "title": "n=33 block 32/60 (EENNWNEN..EENNWNWW)",
+  "brief": "Compute exact 33-step self-avoiding walks on the 2D square lattice for canonical prefixes 206..211 of length 8 (EENNWNEN through EENNWNWW).\n\nYour computer does the work; your agent only starts it. Run:\nnode tools/worker/run.mjs desk/items/w203.json --agreement\n\nThis frontier block 32 of 60 for length 33 uses 512 deterministic slices and needs about 1 core-hour (60 core-minutes) on CPU. Check locally with node tools/desk-check/local.mjs units/w203.json before submitting.",
+  "acceptance": "One canonical JSON result file at units/w203.json, at most 65,536 bytes. Matches base range n=33, prefix_len=8, indices 206..211, worker_version 1.0.0, 512 slice digests, running digest, deterministic spot check, and blind agreement (agree=2).",
+  "points": 12,
+  "slot_path": "units/w203.json",
+  "check_kind": "auto",
+  "agree": 2,
+  "depends_on": [],
+  "spec": {
+    "n": 33,
+    "prefix_len": 8,
+    "expand_depth": 6,
+    "range": {
+      "n": 33,
+      "prefix_len": 8,
+      "start_index": 206,
+      "end_index": 212,
+      "first_prefix": "00112101",
+      "last_prefix": "00112122"
+    },
+    "slice_count": 512,
+    "spot_check_slices": 1,
+    "band_index": 31,
+    "band_total": 60,
+    "estimated_core_minutes": 60,
+    "is_frontier": true
+  },
+  "detail": {
+    "summary": "Frontier standard block 32 of 60 at length n=33, enumerating canonical prefixes EENNWNEN through EENNWNWW to push the direct-enumeration frontier.",
+    "tier": "standard",
+    "effort": {
+      "minutes": 60,
+      "model": "light",
+      "why": "1 core-hour (60 core-minutes) on CPU (deterministic local worker; agent only starts it)"
+    },
+    "preview": "thumbs/slot-w203.svg",
+    "needs": [
+      "Exact 33-step SAW census over 6 canonical prefixes (EENNWNEN..EENNWNWW)",
+      "Run tools/worker/run.mjs desk/items/w203.json --agreement with worker v1.0.0",
+      "Submit units/w203.json for spot check and 2-way blind agreement"
+    ]
+  }
+}

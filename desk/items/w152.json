@@ -1,0 +1,45 @@
+{
+  "item_id": "w152",
+  "title": "n=32 block 23/42 (ENESEEE..ENESESE)",
+  "brief": "Compute exact 32-step self-avoiding walks on the 2D square lattice for canonical prefixes 143..148 of length 7 (ENESEEE through ENESESE).\n\nYour computer does the work; your agent only starts it. Run:\nnode tools/worker/run.mjs desk/items/w152.json --agreement\n\nThis known-term block 23 of 42 for length 32 uses 512 deterministic slices and needs about 1 core-hour (60 core-minutes) on CPU. Check locally with node tools/desk-check/local.mjs units/w152.json before submitting.",
+  "acceptance": "One canonical JSON result file at units/w152.json, at most 65,536 bytes. Matches base range n=32, prefix_len=7, indices 143..148, worker_version 1.0.0, 512 slice digests, running digest, deterministic spot check, and blind agreement (agree=2).",
+  "points": 12,
+  "slot_path": "units/w152.json",
+  "check_kind": "auto",
+  "agree": 2,
+  "depends_on": [],
+  "spec": {
+    "n": 32,
+    "prefix_len": 7,
+    "expand_depth": 6,
+    "range": {
+      "n": 32,
+      "prefix_len": 7,
+      "start_index": 143,
+      "end_index": 149,
+      "first_prefix": "0103000",
+      "last_prefix": "0103030"
+    },
+    "slice_count": 512,
+    "spot_check_slices": 1,
+    "band_index": 22,
+    "band_total": 42,
+    "estimated_core_minutes": 60,
+    "is_frontier": false
+  },
+  "detail": {
+    "summary": "Reproduce known term n=32 (block 23 of 42) across canonical prefixes ENESEEE through ENESESE, recording exact walk count and squared-distance sum.",
+    "tier": "standard",
+    "effort": {
+      "minutes": 60,
+      "model": "light",
+      "why": "1 core-hour (60 core-minutes) on CPU (deterministic local worker; agent only starts it)"
+    },
+    "preview": "thumbs/slot-w152.svg",
+    "needs": [
+      "Exact 32-step SAW census over 6 canonical prefixes (ENESEEE..ENESESE)",
+      "Run tools/worker/run.mjs desk/items/w152.json --agreement with worker v1.0.0",
+      "Submit units/w152.json for spot check and 2-way blind agreement"
+    ]
+  }
+}

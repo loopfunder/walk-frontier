@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "unit_id": "w004",
+  "worker_version": "0.9.0",
+  "range": {
+    "n": 27,
+    "prefix_len": 5,
+    "start_index": 0,
+    "end_index": 9,
+    "first_prefix": "00000",
+    "last_prefix": "00110"
+  },
+  "result": {
+    "n": 27,
+    "walks": "516",
+    "r2_sum": "3428",
+    "polygon_returns": "512",
+    "max_r2": 729,
+    "subprefixes": 1339
+  },
+  "digest": "a6f5d46ec41bebd4d1d4217c8fa378c2de718c6457a29b6400b274e39720a200",
+  "slice_digests": "PlU7qqxXoTf9M8DD247PqPY5pfV6LMtkC+HsFwYWPs2mVDe0kNQsKP/8fvWB0JkyUSm2Z9JLKRGqikznZbi13lBQV6NDQCzNELVBXyMvGrJyX+U2GF4UWMQYZHcJKBeWi9YkGLmNWBvaX4ForK/MTaKNqkDsuX1VBhqWu06TriNxMvhERciJZhazjoMwowiZHXqUh0ZRBSQa+XZkBQGoHEk3ithNBORECR2kf4siAKrcvgYlZtOMECRVRH+CHg04kVi/6C6WeivTYegjqYpiTV1PW0Qw62tTFYySikSHxbPh/Hs4b0amzfSsVAnvwnQX2CEqJXMrWI0aNnOvQjfyHsSCtHXv5aRY7hreYhgDIumZ5MvGb54qDt8U0lzQAENnwqTBJkMXotinniAdAaOnS0p6GAXMiPjdiEvnNp8Kd9Ob/X/TXGKwxGaa7FHaFrRNcDQTUvRkjXKFjttKRPqv+Xp37F1fdqe2gB62LhV2pmha1C+mcOmTJ78Fjnd6J4AT4ImvspgTEblNeMh6mfyrJBM6LniCQXAsBsoTs0qDaNTAeRCobI0WUhsGyEm3XsujJcxrdAjajX/7X2bFR8Qdb+2ijW+iv9oitWClrtC9+Q/7hCYzvZcVkMiWhhARQ+OeP02aseloy6A219gx6l2pUdwxn2xM1Xlw+0x8RwZ0iRQ=",
+  "slice_summaries": "01000107N7#Mrx%xgo*rP]4f!6JM#Mrx%xgo*rP]4f!6JM#Mrx%xgo*rP]4f!6JM#Mrx%xgo*rP]4f!6JM#Mrx%xgo*rP]4f  ",
+  "measured": null
+}

@@ -1,0 +1,45 @@
+{
+  "item_id": "w032",
+  "title": "n=29 block 15/26 (ENESENN..ENESSSE)",
+  "brief": "Compute exact 29-step self-avoiding walks on the 2D square lattice for canonical prefixes 147..156 of length 7 (ENESENN through ENESSSE).\n\nYour computer does the work; your agent only starts it. Run:\nnode tools/worker/run.mjs desk/items/w032.json --agreement\n\nThis known-term block 15 of 26 for length 29 uses 64 deterministic slices and needs about 5 core-minutes on CPU. Check locally with node tools/desk-check/local.mjs units/w032.json before submitting.",
+  "acceptance": "One canonical JSON result file at units/w032.json, at most 65,536 bytes. Matches base range n=29, prefix_len=7, indices 147..156, worker_version 1.0.0, 64 slice digests, running digest, deterministic spot check, and blind agreement (agree=2).",
+  "points": 1,
+  "slot_path": "units/w032.json",
+  "check_kind": "auto",
+  "agree": 2,
+  "depends_on": [],
+  "spec": {
+    "n": 29,
+    "prefix_len": 7,
+    "expand_depth": 5,
+    "range": {
+      "n": 29,
+      "prefix_len": 7,
+      "start_index": 147,
+      "end_index": 157,
+      "first_prefix": "0103011",
+      "last_prefix": "0103330"
+    },
+    "slice_count": 64,
+    "spot_check_slices": 1,
+    "band_index": 14,
+    "band_total": 26,
+    "estimated_core_minutes": 5,
+    "is_frontier": false
+  },
+  "detail": {
+    "summary": "Reproduce known term n=29 (block 15 of 26) across canonical prefixes ENESENN through ENESSSE, recording exact walk count and squared-distance sum.",
+    "tier": "starter",
+    "effort": {
+      "minutes": 5,
+      "model": "light",
+      "why": "5 core-minutes on CPU (deterministic local worker; agent only starts it)"
+    },
+    "preview": "thumbs/slot-w032.svg",
+    "needs": [
+      "Exact 29-step SAW census over 10 canonical prefixes (ENESENN..ENESSSE)",
+      "Run tools/worker/run.mjs desk/items/w032.json --agreement with worker v1.0.0",
+      "Submit units/w032.json for spot check and 2-way blind agreement"
+    ]
+  }
+}

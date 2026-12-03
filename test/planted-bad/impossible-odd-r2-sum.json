@@ -1,0 +1,25 @@
+{
+  "schema_version": 2,
+  "unit_id": "w004",
+  "worker_version": "1.0.0",
+  "range": {
+    "n": 27,
+    "prefix_len": 5,
+    "start_index": 0,
+    "end_index": 9,
+    "first_prefix": "00000",
+    "last_prefix": "00110"
+  },
+  "result": {
+    "n": 27,
+    "walks": "3373103588",
+    "r2_sum": "400777960676",
+    "polygon_returns": "19728280",
+    "max_r2": 729,
+    "subprefixes": 1339
+  },
+  "digest": "0e95a89abdcf18201b8cb58303b5cdcf8b355a1ef2dd2724e4047ac1a0d201a6",
+  "slice_digests": "PWmlyjRJE3GQiQgJ/aM5W0vGBg3JqMH6tNz2LR9h3fzksZS/fMdo4nn2Ju4ZJlKc0/POfeAWPNxazm9j6beJypgyjqR39YXM7FrvE40Y+OvDjw7cd9eZl7vGz1RWiL+5jjOJTziEqc83bNiQccYdP5sScQL7WCQlOuzIY8fAu5IJ4Ku+SLZ6cieW5qq5dw3famM4FoH8Q7371Dtbvje4HNtdGUQSXb2ZiYiEWAmXDNmJslTf/qEqkKISl7go2T69e1GgNdsLAH9O4ZRvQOB2t9nwa+AzkGQpZ1SEeSQCRo1FZN1O0qWQbPPMcgU8pq1nlNgyMf4Y3Q5Jkhf84iTn25lKX0JLKp1dCzfG13JapVnojGHTvcGhY8d+mcS6s1ltKJLfozStF1qdtEdcz9/DkYQ0aJ8YPYgaIO554ejtbhS6wbdy3Gy5ErqmlvrW/oRhmzSZKLF8EM433lXLgdgoVdcCmMMx5eFIsi5yB5V7pZylFxOVw0CmJUFxZSB3pbuZ5d9XxHPnIuV6apq1D5yyW86CX4XWDkJNAZnuTULzTkQGoOJyhfjLu5azJHAcdCRBk0NGJCOmAtDfkxOaz4vZYTC4GRqk8F1umsjUvLi8Y2p5cMzd90sPTMHmT6fzJbV7r+mZglkJOhONrcRxVgx2/GtgfxMAAVtSj7OaTie2MGY=",
+  "slice_summaries": "1d221607 !          CC $          #n %          &] )          ,8 1          7Q C          P! d            !I            #p            &a            ,B            7b            PD             d !          !H #          #n %          &] )          ,8 1          7Q C          P! d            !I            #p            &a            ,B            7b            PD             d !          !H #          #n %          &] )          ,8 1          7Q C          P! d            !I            #p            &a            ,B            7b            PD             d !          !H #          #n %          &] )          ,8 1          7Q C          P! d            !I            #p            &a            ,B            7b            PD             d !          !H #          #n %          &] )          ,8 1          7Q||%fwlBSjO6IkN!/            !I            #p            &a            ,B            7b             C",
+  "measured": null
+}

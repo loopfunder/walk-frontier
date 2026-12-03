@@ -1,0 +1,20 @@
+{
+  "name": "walk-frontier",
+  "private": true,
+  "type": "module",
+  "description": "A distributed compute census of self-avoiding walks on the square lattice.",
+  "license": "Apache-2.0 AND CC-BY-4.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs tools/desk-check/test/*.test.mjs",
+    "check": "node tools/desk-check/local.mjs",
+    "worker": "node tools/worker/run.mjs",
+    "make-units": "node tools/make-units.mjs",
+    "assemble": "node tools/assemble.mjs",
+    "registry": "node tools/registry/build-units-index.mjs",
+    "thumbs": "node tools/make-thumbs.mjs",
+    "serve": "python3 -m http.server 8080"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "unit_id": "w002",
+  "worker_version": "1.0.0",
+  "range": {
+    "n": 21,
+    "prefix_len": 4,
+    "start_index": 0,
+    "end_index": 13,
+    "first_prefix": "0000",
+    "last_prefix": "0122"
+  },
+  "result": {
+    "n": 21,
+    "walks": "2408806028",
+    "r2_sum": "186289216332",
+    "polygon_returns": "19781168",
+    "max_r2": 441,
+    "subprefixes": 740
+  },
+  "digest": "e96985e00c0a37a8062a7c317ab53e2216fb924f02d7abfd57aae7fcf4f19220",
+  "slice_digests": "g+4u0Rc2H4LYHOLX8qN7V2Dth6ODwrjYbt+kVlo9muGJQFdQ9uHmTltYrT/pLrFaWp2+R15TWf+6AX9wUOa0fAD7uVWZJsTe9TumySzrOcfqH9sbhfLzpABC4NQfQS9TJc4BPcT+r82QfDlA4vzmAU4ICIRRA3fhWJ9NeFYr/gD9byi7TPr85wW3kb2l7WhcAWYz0dL2YDaRFushN1bQNVcmL2fJmJ9geYAcLpHTx2UaoN/38eO2Eam+BP+XPnv2TGHTPDtezvtQDEFiaKLwt/iJ+Ws3vfrmu/Q5HjKtSxyWrhDhz3gGm9vsINP9mkAStbtPMeO42pSzmlz5ltNQSQ==",
+  "measured": {
+    "wall_seconds": 0.79,
+    "core_seconds": 5.434,
+    "threads": 8
+  }
+}

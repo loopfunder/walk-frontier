@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "catalog": "units",
+  "index": "units/index.json",
+  "checker": "work-unit.mjs",
+  "stage": "work-unit",
+  "registry": "build-units-index.mjs",
+  "seedIds": [
+    "w001",
+    "w002",
+    "w003"
+  ],
+  "specs": true,
+  "workUnits": true,
+  "pages": [
+    "index.html",
+    "src",
+    "units",
+    "LICENSE",
+    "LICENSE-RESULTS",
+    "NOTICE"
+  ]
+}

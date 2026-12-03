@@ -1,0 +1,29 @@
+{
+  "schema_version": 2,
+  "unit_id": "w004",
+  "worker_version": "1.0.0",
+  "range": {
+    "n": 27,
+    "prefix_len": 5,
+    "start_index": 0,
+    "end_index": 9,
+    "first_prefix": "00000",
+    "last_prefix": "00110"
+  },
+  "result": {
+    "n": 27,
+    "walks": "3373103588",
+    "r2_sum": "400777962692",
+    "polygon_returns": "19728280",
+    "max_r2": 729,
+    "subprefixes": 1339
+  },
+  "digest": "36950d937453caa978c5a3afc64d09d3e7e47cafd3d68d660fbd6e6d90775899",
+  "slice_digests": "8uxCrKlv6GtXpgVMBBFVHMgk+NiEDGiJTMxzbk1yGr/CMfYgKGdtVFUCINIaqfjJQ59RCCeCnaN/rcYs4r7eOi2otmC1hw/Y8qYH84VzPNq7y7XCXhm6cjbAeM/rwuiIO2+EAuUv1V+9A3Jp0cixkzffIK5T4/Yv7Mebvxuy+cjHYJpCNsge6HWz4w3WlC7wPgT1m4SWJT2A39AAUnCuzSpU24GSGngWOVHd8TV3If9KbLqpc0A6NGMhqcTshIiC/6B7/PFdsQ3mOgjQQXjt94+eF1VwjiB0Qq7Hpd6yY9BvBRfwuzgWuENB8HYik83jA8iFPbwoWmHg+BPMq0vYL3DxtcD1M8zoPJCk6njIGB9WBNJP/Tp7vTeeb0p4bgpLMLxI3NY0/f1bO/CYrYgmyuzYInp9rslDgiBFxFBiZSQISvgfbKz+aShk+MnnzUH6FX8ne+m2O/baBHkJYHBCaMcfPT98xz6Nc9hm0xvl/Fb1C8LxNVAKiSxS4dMeH5J3JgIZd0/NVkTNYXvPML0vqaqDj5Cthdz/+7UKupdC1xVRLUe6q3ILB9Cum7MaD29fsElxrnlS2QpaTKfCDoeYnLlMK6lAeLhSmsjUvLi8Y2qbNzvhyMl5EnFIfObFtUV2pskAVaXcOVdylqLsJLULsWE3XU4HKV0Sz9ZE71TkmPA=",
+  "slice_summaries": "1d221607 !   )      CC $   1      &] %   C      ,8 )   d      7Q 1  !H      P! C  #n         e  &]        !J  ,8        #r  7Q        &e  P!        ,J     !      7r     #      Pe     %      !H !   )      #n #   1      &] %   C      ,8 )   d      7Q 1  !H      P! C  #n         e  &]        !J  ,8        #r  7Q        &e  P!        ,J     !      7r     #      Pe     %      !H !   )      #n #   1      &] %   C      ,8 )   d      7Q 1  !H      P! C  #n         e  &]        !J  ,8        #r  7Q        &e  P!        ,J     !      7r     #      Pe     %      !H !   )      #n #   1      &] %   C      ,8 )   d      7Q 1  !H      P! C  #n         e  &]        !J  ,8        #r  7Q        &e  P!        ,J     !      7r     #      Pe     %      !H !   )      #n #   1      &] %   C      ,8 )   d      7Q 1  !H      P!||%fwlBSjO6IkN!/  &]        !J  ,8        #r  7Q        &e  P!        ,J     !      7r     #       d",
+  "measured": {
+    "wall_seconds": 0,
+    "core_seconds": 1000000000,
+    "threads": 1
+  }
+}

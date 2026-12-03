@@ -1,0 +1,44 @@
+{
+  "item_id": "w003",
+  "title": "n=22 block 1/1 (EEEE..ENWW)",
+  "brief": "Compute exact 22-step self-avoiding walks on the 2D square lattice for canonical prefixes 0..12 of length 4 (EEEE through ENWW).\n\nYour computer does the work; your agent only starts it. Run:\nnode tools/worker/run.mjs desk/items/w003.json --agreement\n\nThis seed calibration for length 22 uses 32 deterministic slices and needs about 1 core-minutes on CPU. Check locally with node tools/desk-check/local.mjs units/w003.json before submitting.",
+  "acceptance": "One canonical JSON result file at units/w003.json, at most 65,536 bytes. Matches base range n=22, prefix_len=4, indices 0..12, worker_version 1.0.0, 32 slice digests, running digest, deterministic spot check, and seed verification.",
+  "points": 1,
+  "slot_path": "units/w003.json",
+  "check_kind": "auto",
+  "depends_on": [],
+  "spec": {
+    "n": 22,
+    "prefix_len": 4,
+    "expand_depth": 4,
+    "range": {
+      "n": 22,
+      "prefix_len": 4,
+      "start_index": 0,
+      "end_index": 13,
+      "first_prefix": "0000",
+      "last_prefix": "0122"
+    },
+    "slice_count": 32,
+    "spot_check_slices": 1,
+    "band_index": 0,
+    "band_total": 1,
+    "estimated_core_minutes": 1,
+    "is_frontier": false
+  },
+  "detail": {
+    "summary": "Calibration block enumerating every 22-step self-avoiding walk on the square grid (EEEE through ENWW) to verify the worker against published counts.",
+    "tier": "starter",
+    "effort": {
+      "minutes": 1,
+      "model": "light",
+      "why": "1 core-minutes on CPU (deterministic local worker; agent only starts it)"
+    },
+    "preview": "thumbs/slot-w003.svg",
+    "needs": [
+      "Exact 22-step SAW census over 13 canonical prefixes (EEEE..ENWW)",
+      "Run tools/worker/run.mjs desk/items/w003.json --agreement with worker v1.0.0",
+      "Submit units/w003.json for spot check and 2-way blind agreement"
+    ]
+  }
+}

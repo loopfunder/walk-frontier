@@ -1,0 +1,45 @@
+{
+  "item_id": "w182",
+  "title": "n=33 block 11/60 (EEENNNEE..EEENNNNW)",
+  "brief": "Compute exact 33-step self-avoiding walks on the 2D square lattice for canonical prefixes 66..71 of length 8 (EEENNNEE through EEENNNNW).\n\nYour computer does the work; your agent only starts it. Run:\nnode tools/worker/run.mjs desk/items/w182.json --agreement\n\nThis frontier block 11 of 60 for length 33 uses 512 deterministic slices and needs about 1 core-hour (60 core-minutes) on CPU. Check locally with node tools/desk-check/local.mjs units/w182.json before submitting.",
+  "acceptance": "One canonical JSON result file at units/w182.json, at most 65,536 bytes. Matches base range n=33, prefix_len=8, indices 66..71, worker_version 1.0.0, 512 slice digests, running digest, deterministic spot check, and blind agreement (agree=2).",
+  "points": 12,
+  "slot_path": "units/w182.json",
+  "check_kind": "auto",
+  "agree": 2,
+  "depends_on": [],
+  "spec": {
+    "n": 33,
+    "prefix_len": 8,
+    "expand_depth": 6,
+    "range": {
+      "n": 33,
+      "prefix_len": 8,
+      "start_index": 66,
+      "end_index": 72,
+      "first_prefix": "00011100",
+      "last_prefix": "00011112"
+    },
+    "slice_count": 512,
+    "spot_check_slices": 1,
+    "band_index": 10,
+    "band_total": 60,
+    "estimated_core_minutes": 60,
+    "is_frontier": true
+  },
+  "detail": {
+    "summary": "Frontier standard block 11 of 60 at length n=33, enumerating canonical prefixes EEENNNEE through EEENNNNW to push the direct-enumeration frontier.",
+    "tier": "standard",
+    "effort": {
+      "minutes": 60,
+      "model": "light",
+      "why": "1 core-hour (60 core-minutes) on CPU (deterministic local worker; agent only starts it)"
+    },
+    "preview": "thumbs/slot-w182.svg",
+    "needs": [
+      "Exact 33-step SAW census over 6 canonical prefixes (EEENNNEE..EEENNNNW)",
+      "Run tools/worker/run.mjs desk/items/w182.json --agreement with worker v1.0.0",
+      "Submit units/w182.json for spot check and 2-way blind agreement"
+    ]
+  }
+}

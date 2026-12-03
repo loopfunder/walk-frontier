@@ -1,0 +1,45 @@
+{
+  "item_id": "w133",
+  "title": "n=32 block 4/42 (EEENESE..EEENNNN)",
+  "brief": "Compute exact 32-step self-avoiding walks on the 2D square lattice for canonical prefixes 19..25 of length 7 (EEENESE through EEENNNN).\n\nYour computer does the work; your agent only starts it. Run:\nnode tools/worker/run.mjs desk/items/w133.json --agreement\n\nThis known-term block 4 of 42 for length 32 uses 512 deterministic slices and needs about 1 core-hour (60 core-minutes) on CPU. Check locally with node tools/desk-check/local.mjs units/w133.json before submitting.",
+  "acceptance": "One canonical JSON result file at units/w133.json, at most 65,536 bytes. Matches base range n=32, prefix_len=7, indices 19..25, worker_version 1.0.0, 512 slice digests, running digest, deterministic spot check, and blind agreement (agree=2).",
+  "points": 12,
+  "slot_path": "units/w133.json",
+  "check_kind": "auto",
+  "agree": 2,
+  "depends_on": [],
+  "spec": {
+    "n": 32,
+    "prefix_len": 7,
+    "expand_depth": 6,
+    "range": {
+      "n": 32,
+      "prefix_len": 7,
+      "start_index": 19,
+      "end_index": 26,
+      "first_prefix": "0001030",
+      "last_prefix": "0001111"
+    },
+    "slice_count": 512,
+    "spot_check_slices": 1,
+    "band_index": 3,
+    "band_total": 42,
+    "estimated_core_minutes": 60,
+    "is_frontier": false
+  },
+  "detail": {
+    "summary": "Reproduce known term n=32 (block 4 of 42) across canonical prefixes EEENESE through EEENNNN, recording exact walk count and squared-distance sum.",
+    "tier": "standard",
+    "effort": {
+      "minutes": 60,
+      "model": "light",
+      "why": "1 core-hour (60 core-minutes) on CPU (deterministic local worker; agent only starts it)"
+    },
+    "preview": "thumbs/slot-w133.svg",
+    "needs": [
+      "Exact 32-step SAW census over 7 canonical prefixes (EEENESE..EEENNNN)",
+      "Run tools/worker/run.mjs desk/items/w133.json --agreement with worker v1.0.0",
+      "Submit units/w133.json for spot check and 2-way blind agreement"
+    ]
+  }
+}

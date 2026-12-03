@@ -1,0 +1,45 @@
+{
+  "item_id": "w069",
+  "title": "n=30 block 26/70 (ENEEEENN..ENEEENNW)",
+  "brief": "Compute exact 30-step self-avoiding walks on the 2D square lattice for canonical prefixes 265..275 of length 8 (ENEEEENN through ENEEENNW).\n\nYour computer does the work; your agent only starts it. Run:\nnode tools/worker/run.mjs desk/items/w069.json --agreement\n\nThis known-term block 26 of 70 for length 30 uses 64 deterministic slices and needs about 5 core-minutes on CPU. Check locally with node tools/desk-check/local.mjs units/w069.json before submitting.",
+  "acceptance": "One canonical JSON result file at units/w069.json, at most 65,536 bytes. Matches base range n=30, prefix_len=8, indices 265..275, worker_version 1.0.0, 64 slice digests, running digest, deterministic spot check, and blind agreement (agree=2).",
+  "points": 1,
+  "slot_path": "units/w069.json",
+  "check_kind": "auto",
+  "agree": 2,
+  "depends_on": [],
+  "spec": {
+    "n": 30,
+    "prefix_len": 8,
+    "expand_depth": 5,
+    "range": {
+      "n": 30,
+      "prefix_len": 8,
+      "start_index": 265,
+      "end_index": 276,
+      "first_prefix": "01000011",
+      "last_prefix": "01000112"
+    },
+    "slice_count": 64,
+    "spot_check_slices": 1,
+    "band_index": 25,
+    "band_total": 70,
+    "estimated_core_minutes": 5,
+    "is_frontier": false
+  },
+  "detail": {
+    "summary": "Reproduce known term n=30 (block 26 of 70) across canonical prefixes ENEEEENN through ENEEENNW, recording exact walk count and squared-distance sum.",
+    "tier": "starter",
+    "effort": {
+      "minutes": 5,
+      "model": "light",
+      "why": "5 core-minutes on CPU (deterministic local worker; agent only starts it)"
+    },
+    "preview": "thumbs/slot-w069.svg",
+    "needs": [
+      "Exact 30-step SAW census over 11 canonical prefixes (ENEEEENN..ENEEENNW)",
+      "Run tools/worker/run.mjs desk/items/w069.json --agreement with worker v1.0.0",
+      "Submit units/w069.json for spot check and 2-way blind agreement"
+    ]
+  }
+}

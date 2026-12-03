@@ -1,0 +1,36 @@
+{
+  "slug": "walk-frontier",
+  "check_name": "desk-check",
+  "desk_bot_id": 363262555,
+  "licence": "Apache-2.0 (code), CC-BY-4.0 (results)",
+  "slots": [
+    {
+      "pattern": "^units/(?<item>w(?:00[1-9]|0[1-9][0-9]|1[0-9]{2}|2[0-5][0-9]|26[0-8]))\\.json$",
+      "item_id": "{item}",
+      "max_bytes": 65536,
+      "description": "One verified work-unit result file, units/w001.json to units/w268.json. Format in docs/FORMAT.md."
+    }
+  ],
+  "protected": [
+    "tools/**",
+    ".github/**",
+    "desk/**",
+    "tests/**",
+    "test/**",
+    "docs/**",
+    "src/**",
+    "thumbs/**",
+    "shots/**",
+    "index.html",
+    "units/index.json",
+    "package.json",
+    "README.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "LICENSE",
+    "LICENSE-RESULTS",
+    "NOTICE",
+    "BUILD_REPORT.md",
+    ".gitignore"
+  ]
+}

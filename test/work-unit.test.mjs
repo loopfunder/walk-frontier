@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import { spawn, spawnSync } from 'node:child_process';
+import { once } from 'node:events';
 import { existsSync, mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -163,6 +165,53 @@ test('Walk Frontier worker is deterministic across thread counts and resumes cle
   assert.equal(p2.completed, true);
   assert.equal(readFileSync(outRes).equals(readFileSync(out1)), true);
 });
+
+for (const signal of ['SIGINT', 'SIGTERM']) {
+  test(`single-thread CLI pauses and resumes after ${signal}`, async (t) => {
+    const dir = scratch(t);
+    const itemPath = join(dir, 'unit.json');
+    const outPath = join(dir, 'resumed.json');
+    const directPath = join(dir, 'direct.json');
+    const checkpoint = `${itemPath}.checkpoint.json`;
+    const sliceCount = 24;
+    const item = makeSmallUnit('w004', 0, 5, sliceCount);
+    // Allow time to observe normal CLI progress before the unit finishes.
+    item.spec.n = item.spec.range.n = 22;
+    writeFileSync(itemPath, JSON.stringify(item));
+
+    const args = [join(ROOT, 'tools/worker/run.mjs'), itemPath, '--threads', '1', '--agreement', '--out'];
+    const limits = { timeout: 60_000, killSignal: 'SIGKILL' };
+    const child = spawn(process.execPath, [...args, outPath], { ...limits, stdio: ['ignore', 'ignore', 'pipe'] });
+    let stderr = '';
+    let slicesAtSignal;
+    child.stderr.setEncoding('utf8');
+    child.stderr.on('data', (chunk) => {
+      stderr += chunk;
+      if (slicesAtSignal !== undefined) return;
+      const progress = stderr.match(/\] (\d+)\/\d+ \(/);
+      if (progress && Number(progress[1]) < sliceCount && child.kill(signal)) {
+        slicesAtSignal = Number(progress[1]);
+      }
+    });
+    const [code, exitSignal] = await once(child, 'close');
+    assert.ok(slicesAtSignal > 0, 'sent a signal after partial CLI progress');
+    assert.equal(exitSignal, null, 'worker should exit without being killed');
+    assert.equal(code, 130, 'worker should exit with the pause status');
+    assert.ok(!existsSync(outPath), 'paused worker should leave no result');
+    assert.ok(existsSync(checkpoint), 'paused worker should write the default checkpoint');
+    const slicesSaved = Object.keys(JSON.parse(readFileSync(checkpoint, 'utf8')).slices).length;
+    assert.ok(slicesSaved < sliceCount && slicesSaved >= slicesAtSignal, 'checkpoint should preserve partial progress');
+
+    const resumed = spawnSync(process.execPath, [...args, outPath], { ...limits, encoding: 'utf8' });
+    assert.equal(resumed.status, 0, 'resume should complete');
+    assert.ok(resumed.stderr.includes(`slices ${slicesSaved}/${sliceCount} (resumed)`), 'resume should load the saved checkpoint');
+    assert.ok(!existsSync(checkpoint), 'completed worker should remove its checkpoint');
+
+    const direct = spawnSync(process.execPath, [...args, directPath, '--quiet'], limits);
+    assert.equal(direct.status, 0, 'direct run should complete');
+    assert.ok(readFileSync(outPath).equals(readFileSync(directPath)), 'canonical agreement bytes should match');
+  });
+}
 
 test('all 268 generated items, partition, index, and thumbnails satisfy desk and tier rules', () => {
   const itemsDir = join(ROOT, 'desk', 'items');
